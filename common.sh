@@ -26,7 +26,7 @@ timestamp(){
 echo -e "$(timestamp) [INFO] ===== script started execution =====" | tee -a $logs_file
 
 validate(){
-    if [ $! -ne 0 ]; then
+    if [ $? -ne 0 ]; then
         echo -e "$(timestamp) [ERROR] ${2}..${R}FAILED${N}" | tee -a $logs_file
         exit 1
     else
