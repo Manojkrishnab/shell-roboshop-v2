@@ -19,6 +19,8 @@ logs_file="${logs_folder}/${0}.log"
 # Used later to locate companion .service files shipped alongside each script.
 scripts_dir=$(dirname "$(realpath "$0")")
 
+domain_name="manojops.store"
+
 # ANSI color codes for terminal output.
 R=$'\e[31m'   # Red   — failure
 G=$'\e[32m'   # Green — success
