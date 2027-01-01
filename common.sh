@@ -60,7 +60,7 @@ echo -e "$(timestamp) [INFO] ===== script started execution =====" | tee -a $log
 # Exits the whole script on failure so errors are never silently ignored.
 # ─────────────────────────────────────────────────────────────────────────────
 validate(){
-    if [ $? -ne 0 ]; then
+    if [ $1 -ne 0 ]; then
         echo -e "$(timestamp) [ERROR] ${2}..${R}FAILED${N}" | tee -a $logs_file
         exit 1
     else
